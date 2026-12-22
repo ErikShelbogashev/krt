@@ -4,7 +4,7 @@
 
 Здесь 274 JAR и 838 файлов метаданных. Compose Desktop выбирает нативный Skiko для Linux, macOS и Windows на x64 или arm64. При запуске в classpath попадает версия для текущей платформы. Для работы нужен установленный JDK, для графического окна — доступный рабочий стол. Для задачи разработки `hotRun` нужен JetBrains Runtime 25 с поддержкой HotSwap (подходит JBR из IntelliJ IDEA). Для выпуска с ProGuard используйте JDK с каталогом `jmods`: задача `packageReleaseUberJarForCurrentOS` проверена на таком JDK 24. Обычный `run` проверен на JDK 25. Дистрибутив Gradle хранится [рядом с Wrapper](../gradle/wrapper/distribution).
 
-Команда `./gradlew --refresh-dependencies check` запрашивает актуальные метаданные по обычным правилам Gradle. Параметры корпоративного HTTP(S)-прокси берутся из стандартных свойств Gradle. Новую зависимость для автономного checkout добавляют в зеркало вместе с контрольными суммами. Если рабочая копия впервые открывается через IDE без сети, сначала выполните `./gradlew --offline --version`, чтобы Wrapper собрал локальный ZIP. [Кэш зависимостей Gradle](https://docs.gradle.org/9.9.2/userguide/dependency_caching.html)
+Команда `./gradlew --refresh-dependencies check` запрашивает актуальные метаданные по обычным правилам Gradle. Параметры корпоративного HTTP(S)-прокси берутся из стандартных свойств Gradle. Новую зависимость для автономного checkout добавляют в зеркало вместе с контрольными суммами. Если рабочая копия впервые открывается через IDE без сети, сначала выполните `./gradlew --offline --version`, чтобы Wrapper собрал локальный ZIP. [Кэш зависимостей Gradle](https://docs.gradle.org/9.9.4/userguide/dependency_caching.html)
 
 ## Происхождение и лицензии
 
